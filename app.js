@@ -69,13 +69,13 @@ function toast(msg) {
 /* Savat */
 let cart = [];
 try {
-  cart = JSON.parse(localStorage.getItem('hnst-cart')) || [];
+  cart = JSON.parse(localStorage.getItem('qayta-cart')) || [];
 } catch {
   cart = [];
 }
 
 function saveCart() {
-  localStorage.setItem('hnst-cart', JSON.stringify(cart));
+  localStorage.setItem('qayta-cart', JSON.stringify(cart));
   renderCart();
 }
 

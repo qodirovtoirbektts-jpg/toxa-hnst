@@ -1,6 +1,8 @@
-# HNST (Toxa)
+# QAYTA (Toxa)
 
 Toshkentdagi kichik jinsi ustaxonasi uchun sayt. Ustaxona eski kiyimdan olingan paxtadan jinsi tikadi.
+
+QAYTA — oʻylab topilgan brend, sayt portfolio uchun UI namunasi. Manzil, telefon, ismlar va sharhlar namuna sifatida yozilgan.
 
 Sayt: https://qodirovtoirbektts-jpg.github.io/toxa-hnst/
 
