@@ -3,153 +3,309 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HNST (Toxa) — 100% Qayta Ishlangan Sirkulyar Denim & Ekologik Jinsilar</title>
+  <title>HNST (Toxa) — qayta ishlangan paxtadan tikilgan jinsilar</title>
+  <meta name="description" content="HNST — Toshkentdagi kichik jinsi ustaxonasi. Eski kiyimdan olingan paxtadan jinsi tikamiz. Eski jinsini olib kelsangiz, yangisiga 20% chegirma.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Eco Impact Ticker -->
-  <div class="eco-ticker">
-    <span>♻️ 0 LITR TOZA SUV ISROF QILINDI • 100% SIKLIK QAYTA ISHLANGAN TOLALAR • ZARARLI KIMYOVIY MODDALARSIZ</span>
-  </div>
+  <header class="header">
+    <div class="container header-row">
+      <a href="#" class="logo" aria-label="HNST bosh sahifa">HNST<span class="logo-badge">Toxa</span></a>
 
-  <!-- Header -->
-  <header class="hnst-header">
-    <div class="container header-grid">
-      <div class="h-left">
-        <a href="#fit-finder">Fasonlar</a>
-        <a href="#collection">Kolleksiya</a>
-        <a href="#circular">Sirkulyar Texnologiya</a>
-      </div>
+      <nav class="nav" id="nav">
+        <a href="#kolleksiya">Kolleksiya</a>
+        <a href="#fasonlar">Fason va oʻlcham</a>
+        <a href="#ustaxona">Ustaxona haqida</a>
+        <a href="#topshirish">Eski jinsini topshirish</a>
+        <a href="#savollar">Savollar</a>
+      </nav>
 
-      <div class="h-center">
-        <a href="#" class="hnst-logo">HNST<span class="hnst-toxa">Toxa</span></a>
-      </div>
-
-      <div class="h-right">
-        <div class="eco-cart" id="cartTrigger">
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+998712005577">+998 71 200 55 77</a>
+        <button class="icon-btn" id="cartOpen" aria-label="Savatni ochish">
           <i class="fa-solid fa-bag-shopping"></i>
-          <span class="cart-pill" id="cartBadge">0</span>
-        </div>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menyu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hnst-hero">
-    <div class="container hero-content">
-      <span class="tag-denim">Barqaror Moda Inqilobi</span>
-      <h1>Toza Vijdon Bilan Kiyiladigan <span class="text-denim">Mukammal Denim</span></h1>
-      <p>
-        An'anaviy jinsi ishlab chiqarishda 7,000 litr toza suv sarflanadi. HNST esa eski paxta va tashlab yuborilgan kiyimlarni qayta ishlab, dunyodagi eng toza va bardoshli jinsilarni yaratadi.
-      </p>
-      <div class="hero-actions">
-        <a href="#fit-finder" class="btn btn-copper btn-lg">O'z Fasoningizni Toping</a>
-        <a href="#collection" class="btn btn-outline-denim btn-lg">Kolleksiyani Ko'rish</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Denim Fit Finder -->
-  <section class="section" id="fit-finder">
-    <div class="container">
-      <div class="section-title text-center">
-        <span class="sub-denim">Interaktiv Tanlov</span>
-        <h2>O'zingizga Mos Denim Fasonini Tanlang</h2>
-      </div>
-
-      <div class="fit-finder-box">
-        <div class="fit-buttons">
-          <button class="fit-btn active" data-fit="straight">Klassik To'g'ri (Straight Leg)</button>
-          <button class="fit-btn" data-fit="wide">Erkin Keng (Wide Leg)</button>
-          <button class="fit-btn" data-fit="slim">Tana Bo'ylab (Slim Fit)</button>
-          <button class="fit-btn" data-fit="flared">Retro Klesh (Flared)</button>
-        </div>
-
-        <div class="fit-display-card">
-          <div class="fit-visual">
-            <div class="denim-sample-patch" id="fitPatch">
-              <span class="denim-watermark">100% RECYCLED COTTON</span>
-            </div>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Jinsini eski kiyimdan tikamiz</h1>
+          <p class="lead">
+            HNST — Mirobod tumanidagi kichik ustaxona. Odamlar olib kelgan eski jinsilarni titib,
+            tolasidan yangi ip qilamiz va shu matodan tikamiz. Mato qalin, bir-ikki yuvishdan keyin
+            oyoqqa oʻtiradi.
+          </p>
+          <div class="hero-actions">
+            <a href="#kolleksiya" class="btn btn-primary">Kolleksiyani koʻrish</a>
+            <a href="#topshirish" class="link-arrow">Eski jinsini topshirish <i class="fa-solid fa-arrow-right"></i></a>
           </div>
-          <div class="fit-details">
-            <h3 id="fitTitle">Klassik To'g'ri (Straight Leg)</h3>
-            <p id="fitDesc">Vaqt sinovidan o'tgan universal qolip. Har qanday poyabzal va uslub bilan mos tushadi. 13.5 oz zichlikdagi qayta ishlangan xom denim.</p>
-            <div class="fit-specs">
-              <div><strong>Balandlik:</strong> O'rta bel (Mid Rise)</div>
-              <div><strong>Tarkib:</strong> 80% qayta ishlangan paxta, 20% organik paxta</div>
-              <div><strong>Tugmalar:</strong> Qayta ishlangan sof mis</div>
-            </div>
-            <div class="fit-order-row">
-              <span class="fit-price" id="fitPrice">$165.00</span>
-              <button class="btn btn-copper" id="btnAddFitToCart">Savatga Qo'shish</button>
-            </div>
+          <p class="hero-note">
+            <i class="fa-solid fa-truck-fast"></i>
+            Toshkent ichida yetkazib berish bepul, odatda ertasi kuni.
+          </p>
+        </div>
+        <figure class="hero-photo">
+          <img src="img/hero.jpg" alt="Jinsining orqa choʻntagi, sariq ip bilan tikilgan" width="960" height="640">
+          <figcaption>Orqa choʻntak. Ikki qator chok, mis rangli ip.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-ecru" id="kolleksiya">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <h2>Hozir sotuvda</h2>
+            <p class="muted">Har bir modeldan 30–40 dona tikamiz. Tugasa, keyingi partiyani kutish kerak.</p>
+          </div>
+          <div class="filters" id="filters">
+            <button class="chip active" data-filter="all">Hammasi</button>
+            <button class="chip" data-filter="erkak">Erkaklar</button>
+            <button class="chip" data-filter="ayol">Ayollar</button>
+            <button class="chip" data-filter="kurtka">Kurtkalar</button>
           </div>
         </div>
+        <div class="products" id="products"></div>
+      </div>
+    </section>
+
+    <section class="section" id="fasonlar">
+      <div class="container">
+        <h2>Fasonni tanlash</h2>
+        <p class="muted section-intro">Qaysi biri yarashishini bilmasangiz, doʻkonga keling — hammasini kiyib koʻrsa boʻladi.</p>
+
+        <div class="fit-box">
+          <div class="fit-tabs" role="tablist">
+            <button class="fit-tab active" role="tab" aria-selected="true" data-fit="straight">Toʻgʻri</button>
+            <button class="fit-tab" role="tab" aria-selected="false" data-fit="wide">Keng</button>
+            <button class="fit-tab" role="tab" aria-selected="false" data-fit="slim">Ixcham</button>
+            <button class="fit-tab" role="tab" aria-selected="false" data-fit="flared">Klyosh</button>
+          </div>
+
+          <div class="fit-card">
+            <div class="fit-visual">
+              <svg id="fitSvg" viewBox="0 0 120 200" aria-hidden="true"></svg>
+            </div>
+            <div class="fit-info">
+              <h3 id="fitTitle">Toʻgʻri</h3>
+              <p id="fitDesc"></p>
+              <dl class="fit-specs">
+                <div><dt>Bel</dt><dd id="fitRise"></dd></div>
+                <div><dt>Mato</dt><dd>13,5 oz, 80% qayta ishlangan paxta</dd></div>
+                <div><dt>Tugmalar</dt><dd>Mis</dd></div>
+              </dl>
+              <div class="size-row" role="group" aria-label="Oʻlcham">
+                <span class="size-label">Bel oʻlchami (dyuym)</span>
+                <div class="sizes" id="sizes"></div>
+              </div>
+              <div class="fit-order">
+                <span class="price" id="fitPrice"></span>
+                <button class="btn btn-primary" id="addFit">Savatga qoʻshish</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <details class="size-table">
+          <summary>Oʻlchamlar jadvali (santimetrda)</summary>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Oʻlcham</th><th>26</th><th>28</th><th>30</th><th>31</th><th>32</th><th>34</th><th>36</th></tr>
+              </thead>
+              <tbody>
+                <tr><th>Bel</th><td>66</td><td>71</td><td>76</td><td>79</td><td>81</td><td>86</td><td>91</td></tr>
+                <tr><th>Son</th><td>88</td><td>93</td><td>98</td><td>100</td><td>103</td><td>108</td><td>113</td></tr>
+                <tr><th>Uzunlik</th><td colspan="7">Hammasi 86 sm. Boʻyingizga qarab bepul kaltalab beramiz.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted small">Mato birinchi yuvishda 1–2% kirishadi. Ikki oʻlcham orasida boʻlsangiz, kattasini oling.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="ustaxona">
+      <div class="container story-grid">
+        <figure class="story-photo">
+          <img src="img/ip.jpg" alt="Eski jinsidan olingan kulrang ip gʻaltagi va tola namunalari" loading="lazy" width="960" height="720">
+          <figcaption>Eski jinsilardan olingan tola va undan yigirilgan ip.</figcaption>
+        </figure>
+        <div class="story-text">
+          <h2>Ustaxona qanday ishlaydi</h2>
+          <p>
+            Hammasi 2023-yilda boshlandi: uyda eski jinsilar toʻplanib qolgan edi, tashlashga qoʻl bormadi.
+            Bilsak, ularni titib, qaytadan ip qilsa boʻlarkan. Hozir ustaxonada oltita odam ishlaymiz.
+          </p>
+          <ol class="story-steps">
+            <li>Doʻkon va hamkor maktablardagi qutilardan eski kiyimlarni haftada bir marta olib ketamiz.</li>
+            <li>Rangiga qarab ajratamiz, tugma va zamoklarini sokib olamiz, keyin mashinada titamiz. Kislota ishlatilmaydi.</li>
+            <li>Tolaga 20% yangi organik paxta qoʻshamiz — busiz ip moʻrt boʻlib qoladi.</li>
+            <li>Matoni Chirchiqdagi fabrikada toʻqitamiz, bichish va tikish oʻzimizda.</li>
+          </ol>
+          <p class="signature">— Dilshod Karimov, ustaxona asoschisi</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sharhlar">
+      <div class="container">
+        <h2>Xaridorlar nima deydi</h2>
+        <div class="reviews">
+          <blockquote class="review">
+            <p>Ikkinchi marta olyapman. Birinchisini bir yarim yil kiydim, tizzasi endi oqara boshladi, xolos.</p>
+            <footer><strong>Jasur</strong>, Yunusobod · noyabr</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Oʻlchami biroz kichik chiqdi, Telegramga yozgandim, ertasiga kuryer kelib almashtirib ketdi. Mato rostdan qalin ekan.</p>
+            <footer><strong>Madina</strong>, Chilonzor · oktyabr</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Otamning eski jinsilarini topshirdim, chegirma bilan kurtka oldim.</p>
+            <footer><strong>Sardor</strong>, Mirzo Ulugʻbek · sentyabr</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ecru" id="topshirish">
+      <div class="container trade-grid">
+        <div class="trade-info">
+          <h2>Eski jinsini topshiring</h2>
+          <p>
+            Istalgan brenddagi jinsini qabul qilamiz — yirtilgan, rangi oʻchgan boʻlsa ham.
+            Ariza qoldiring, kuryer oʻzi olib ketadi. Har bir topshirilgan jinsi uchun yangisiga
+            20% chegirma kodi SMS orqali keladi.
+          </p>
+          <p class="muted small">Kuryer faqat Toshkent shahri boʻyicha. Viloyatdan boʻlsangiz, pochta orqali yuborishingiz mumkin — Telegramga yozing.</p>
+          <img class="trade-photo" src="img/eski-jinsilar.jpg" alt="Ilgichlarda osilgan eski jinsilar" loading="lazy" width="960" height="720">
+        </div>
+
+        <form class="trade-form" id="tradeForm" novalidate>
+          <label>
+            Ismingiz
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>
+            Telefon raqamingiz
+            <input type="tel" name="phone" autocomplete="tel" placeholder="+998" required>
+          </label>
+          <label>
+            Nechta jinsi
+            <select name="count">
+              <option>1 ta</option>
+              <option>2 ta</option>
+              <option>3 ta</option>
+              <option>4–5 ta</option>
+            </select>
+          </label>
+          <label>
+            <span>Manzil yoki moʻljal <span class="optional">(ixtiyoriy)</span></span>
+            <input type="text" name="address" autocomplete="street-address">
+          </label>
+          <p class="form-error" id="formError" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-block">Ariza qoldirish</button>
+          <p class="form-hint">Ish vaqtida 30 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="savollar">
+      <div class="container faq-wrap">
+        <h2>Koʻp soʻraladigan savollar</h2>
+        <div class="faq">
+          <details>
+            <summary>Yetkazib berish qancha turadi?</summary>
+            <p>Toshkent ichida bepul. Viloyatlarga BTS pochta orqali yuboramiz, narxi 25–40 ming soʻm, 2–4 kun yuradi.</p>
+          </details>
+          <details>
+            <summary>Oʻlchami toʻgʻri kelmasa nima qilaman?</summary>
+            <p>14 kun ichida almashtirib beramiz, faqat yorligʻi uzilmagan va yuvilmagan boʻlsin. Kaltalatgan boʻlsangiz, almashtirib boʻlmaydi.</p>
+          </details>
+          <details>
+            <summary>Qanday yuvish kerak?</summary>
+            <p>Teskari agʻdarib, 30 daraja suvda, oqartiruvchisiz. Birinchi 2–3 marta alohida yuving — indigo biroz rang beradi. Quritgichga solmang.</p>
+          </details>
+          <details>
+            <summary>Choki soʻkilsa-chi?</summary>
+            <p>Chok va tugmalarga bir yil kafolat beramiz. Ustaxonaga olib keling, bepul tikib beramiz.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="logo logo-light">HNST<span class="logo-badge">Toxa</span></p>
+        <address>
+          Toshkent, Mirobod tumani, Afrosiyob koʻchasi, 14<br>
+          Moʻljal: “Oybek” metrosi, 2-chiqish
+        </address>
+        <p class="hours">Seshanba–yakshanba, 10:00–20:00<br>Dushanba — dam olish kuni</p>
+      </div>
+      <div>
+        <h4>Doʻkon</h4>
+        <a href="#kolleksiya">Erkaklar jinsilari</a>
+        <a href="#kolleksiya">Ayollar jinsilari</a>
+        <a href="#kolleksiya">Kurtkalar</a>
+        <a href="#fasonlar">Oʻlchamlar jadvali</a>
+      </div>
+      <div>
+        <h4>Bogʻlanish</h4>
+        <a href="tel:+998712005577"><i class="fa-solid fa-phone"></i> +998 71 200 55 77</a>
+        <a href="https://t.me/" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
       </div>
     </div>
-  </section>
-
-  <!-- Circular Lifecycle -->
-  <section class="section bg-ecru" id="circular">
-    <div class="container">
-      <div class="section-title text-center">
-        <span class="sub-denim">Zero Waste</span>
-        <h2>HNST Sirkulyar Tiklanish Zanjiri</h2>
-      </div>
-
-      <div class="steps-grid">
-        <div class="step-card">
-          <div class="step-num">01</div>
-          <h3>Eski Kiyimlar Yig'uvi</h3>
-          <p>Yevropa bo'ylab foydalanilgan kiyimlar yig'iladi va tolalari bo'yicha saralanadi.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-num">02</div>
-          <h3>Mexanik Tolalash</h3>
-          <p>Hech qanday zaharli kislotalarsiz tolalar qayta iplarga aylantiriladi.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-num">03</div>
-          <h3>Tabiiy Indigo Bo'yog'i</h3>
-          <p>Suvni ifloslantirmaydigan patentlangan elektro-kimyoviy tabiiy rang berish.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-num">04</div>
-          <h3>Cheksiz Qayta Ishlash</h3>
-          <p>Jinsingiz eskirgach, bizga qaytaring va yangisiga 20% chegirma oling.</p>
-        </div>
-      </div>
+    <div class="container footer-bottom">
+      <small>© 2026 HNST. Sayt muallifi — Toxa.</small>
+      <small>Fotosuratlar: Wikimedia Commons, <a href="#" id="creditsOpen">mualliflar roʻyxati</a>.</small>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="hnst-footer">
-    <div class="container footer-content">
-      <div class="f-brand">
-        <h2>HNST <span class="hnst-toxa">Toxa</span></h2>
-        <p>Kelajak avlod uchun toza va mas'uliyatli sirkulyar denim.</p>
-        <small>© 2026 Toxa (qodirovtoirbektts-jpg). Barcha huquqlar himoyalangan.</small>
-      </div>
-      <div class="f-col">
-        <h4>Katalog</h4>
-        <a href="#fit-finder">Erkaklar jinsilari</a>
-        <a href="#fit-finder">Ayollar jinsilari</a>
-        <a href="#">Denim kurtkalar</a>
-      </div>
-      <div class="f-col">
-        <h4>Ekologiya</h4>
-        <a href="#circular">Sirkulyar model</a>
-        <a href="#">Suv hisoboti</a>
-        <a href="#">Kiyimlarni topshirish</a>
-      </div>
+    <div class="container credits" id="credits" hidden>
+      <ul>
+        <li>Orqa choʻntak — A Continuous Lean, CC BY 2.0</li>
+        <li>Toʻgʻri jinsi — Coldwrld, CC BY-SA 4.0</li>
+        <li>Choʻntak — Dvortygirl, CC BY-SA 4.0</li>
+        <li>Qora jinsi — Liface, CC BY-SA 3.0</li>
+        <li>Klyosh — stan abene, CC BY-SA 2.0</li>
+        <li>Kurtka (xom) — Shixart1985, CC BY 2.0</li>
+        <li>Kurtka (och) — NikosLikomitros, CC0</li>
+        <li>Ip va tola — Syced, CC0</li>
+        <li>Eski jinsilar — Magpieturtle, CC BY 4.0</li>
+      </ul>
     </div>
   </footer>
 
-  <div class="toast-hnst" id="hnstToast">Savatga qo'shildi</div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Savat">
+    <div class="cart-head">
+      <h3>Savat</h3>
+      <button class="icon-btn" id="cartClose" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="cart-items" id="cartItems"></ul>
+    <p class="cart-empty" id="cartEmpty">Savat hozircha boʻsh.</p>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Jami</span><strong id="cartTotal">0 soʻm</strong></div>
+      <button class="btn btn-primary btn-block" id="checkout">Buyurtma berish</button>
+      <p class="form-hint">Toʻlov qabul qilganda — naqd yoki Click/Payme orqali.</p>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="app.js"></script>
 </body>
